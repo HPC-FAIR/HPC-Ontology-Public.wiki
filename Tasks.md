@@ -17,6 +17,7 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
 * Code Completion: completing code based existing code or comments. predict the next code token or the next section of code. Generating a code snippet that best completes a given program.
 * Code Search: find matching code for a given natual language query
 * Code Refinement or refactoring: automatically rewriting a codebase which is either buggy or convoluted.
+  * Refactoring: transformations intended to improve code quality (specifically maintainability), while preserving the program behavior (functional requirements) from users’ perspective.
 * Code Repair: or Code Fixing, repair codebases given a compiler error message and a corresponding codebase. or Program Repair, fixing issues in source code. reproducing a code without an existing defect. The defects are found by mining git repositories for very simple commits with descriptive message of the the issue being fixed.
 * Code Review: automatically review and comment on source code
 * Code Translation: transforming code into another form. translate source code from a particular language (e.g. Python) to another
@@ -30,8 +31,8 @@ language (e.g. JavaScript). Also known as Code Transpiling.
   * Semantic Parsing: the program specification is in natural language only. generating executable meaning representations,
 such as lambda calculus or database queries. an unambiguous meaning representation (also referred to as logical forms or semantic representations).  Compared to "Code Generation from Natural Language", Semantic parsing also includes other executable representations such as first order logic and graphs.
   * Fuzzing: generate random but functioning programs for benchmarks and compiler fuzzing.
-* Defect Detection: or Bug Localization or vulerability analysis?: detecting insecure code that can be exploited in attacks such as DoS. The task is a binary classification problem. use commits with information about resolved vulnerabilities to predict detects in new code. detecting errors, bugs in source code??
-  * Vulnerability analysis: another name?
+* Defect Detection: or Bug Localization: detecting insecure code that can be exploited in attacks such as DoS. The task is a binary classification problem. use commits with information about resolved vulnerabilities to predict detects in new code. detecting errors, bugs in source code??
+  * Vulnerability analysis: analyze source code to identify potential security vulnerabilities
   * bug localization: another name?
 * Documentation Translation: translating document from one natual language to another. This is also a natural language processing task.
 * Performance Modeling: modeling the performance of a program, predicting its execution time 
