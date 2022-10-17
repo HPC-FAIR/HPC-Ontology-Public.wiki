@@ -12,3 +12,10 @@ Clone detection
 
 Code Search
 * CodeSearchNet : collected from GitHub
+* NLP2TestableCode: "an Eclipse IDE plugin that retrieves code snippets from the StackOverflow database using natural language queries
+and integrates the retrieved code into a Java codebase."
+
+
+# references
+
+* A Survey on Artificial Intelligence for Source Code: A Dialogue Systems Perspective, 2022
