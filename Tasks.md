@@ -7,24 +7,31 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
   * Predicting variable names and types in JavaScript: JSNice
   * Mapping comments onto code tokens
   * Source code classification and tagging  
+  * API mining
+  * Idiom mining: pattern mining?
+  * Program verification
 * Cloze Testing: occlusion test or “filling the blank”, predicting the correct token in a code function given a natural language description and a code function with a masked token.
 * Clone Detection: find similar pair of code. estimating semantic similarity between two codes. detecting portions of code that mean or do the same thing. Can be considered a sub-field of program analysis.
 * Code Completion: completing code based existing code or comments. predict the next code token or the next section of code. Generating a code snippet that best completes a given program.
 * Code Search: find matching code for a given natual language query
 * Code Refinement: automatically rewriting a codebase which is either buggy or convoluted.
-* Code Repair: repair codebases given a compiler error message and a corresponding codebase. or Program Repair, fixing issues in source code. reproducing a code without an existing defect. The defects are found by mining git repositories for very simple commits with descriptive message of the the issue being fixed.
+* Code Repair: or Code Fixing, repair codebases given a compiler error message and a corresponding codebase. or Program Repair, fixing issues in source code. reproducing a code without an existing defect. The defects are found by mining git repositories for very simple commits with descriptive message of the the issue being fixed.
+* Code Review: automatically review and comment on source code
 * Code Translation: transforming code into another form. translate source code from a particular language (e.g. Python) to another
 language (e.g. JavaScript). Also known as Code Transpiling.
+  * Code migration: another name?
+  * Code Obfuscation
+  * Code deobfuscation
 * Code Summarization: or Code Documentation Generation. generating natual language summary/documentation/comments for a given code snippet
 * Code Generation: generating a snippet of code given a natural language description.  data visualization, bash commands, solve interview-level programming questions.
   * Program synthesis: constructing full or partial programs that complete a specified task. Generating source code from logic statements, input/output pairs, or natural language description. 
   * Semantic Parsing: the program specification is in natural language only. generating executable meaning representations,
 such as lambda calculus or database queries. an unambiguous meaning representation (also referred to as logical forms or semantic representations).  Compared to "Code Generation from Natural Language", Semantic parsing also includes other executable representations such as first order logic and graphs.
   * Fuzzing: generate random but functioning programs for benchmarks and compiler fuzzing.
-* Defect Detection: detecting insecure code that can be exploited in attacks such as DoS. The task is a binary classification problem. use commits with information about resolved vulnerabilities to predict detects in new code. detecting errors, bugs in source code??
+* Defect Detection: or Bug Localization?: detecting insecure code that can be exploited in attacks such as DoS. The task is a binary classification problem. use commits with information about resolved vulnerabilities to predict detects in new code. detecting errors, bugs in source code??
 * Documentation Translation: translating document from one natual language to another. This is also a natural language processing task.
 * Performance Modeling: modeling the performance of a program, predicting its execution time 
-
+* Program Induction: "fit a given pair of input/output examples to mimic program execution, in which the execution correctness is more important than the readability of source code."
 # Taxonomies of task
 
 There are multiple methods to category the tasks. 
@@ -43,3 +50,7 @@ Taxonomy based on input and output
 * Text to Code
 * Text to Text
 * semantic matching  
+
+# References
+* Deep Learning for Source Code Modeling and Generation: Models, Applications, and Challenges, ACM Computing Surveys, Vol. 53, No. 3, Article 62. Publication date: June 2020.
+
