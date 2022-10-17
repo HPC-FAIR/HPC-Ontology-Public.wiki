@@ -13,7 +13,8 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
 * Code Search: find matching code for a given natual language query
 * Code Refinement
 * Code Repair: repair codebases given a compiler error message and a corresponding codebase. or Program Repair, fixing issues in source code. reproducing a code without an existing defect. The defects are found by mining git repositories for very simple commits with descriptive message of the the issue being fixed.
-* Code Translation: transforming code into another form
+* Code Translation: transforming code into another form. translate source code from a particular language (e.g. Python) to another
+language (e.g. JavaScript). Also known as Code Transpiling.
 * Code Summarization: or Code Documentation Generation. generating natual language summary/documentation/comments for a given code snippet
 * Code Generation: generating a snippet of code given a natural language description.  data visualization, bash commands, solve interview-level programming questions.
   * Program synthesis: constructing full or partial programs that complete a specified task. Generating source code from logic statements, input/output pairs, or natural language description. 
