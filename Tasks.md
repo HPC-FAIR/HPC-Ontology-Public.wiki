@@ -60,5 +60,5 @@ Taxonomy based on input and output
 * semantic matching  
 
 # References
-* Deep Learning for Source Code Modeling and Generation: Models, Applications, and Challenges, ACM Computing Surveys, Vol. 53, No. 3, Article 62. Publication date: June 2020.
 
+* Triet H. M. Le, Hao Chen, and Muhammad Ali Babar. 2020. Deep Learning for Source Code Modeling and Generation: Models, Applications, and Challenges. ACM Comput. Surv. 53, 3, Article 62 (May 2021), 38 pages. https://doi.org/10.1145/3383458
