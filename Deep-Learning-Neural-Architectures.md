@@ -4,6 +4,7 @@ Neural architectures describe the general structure of the neural network(s), in
   * Long-Short Term Memory
 * Sequence-to-Sequence architecture
 * Transformers
+  * GPT: Generative Pretrained Transformers
 
 # References
 
