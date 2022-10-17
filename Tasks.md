@@ -40,16 +40,22 @@ such as lambda calculus or database queries. an unambiguous meaning representati
 * Performance Modeling: modeling the performance of a program, predicting its execution time 
 * Program Induction: "fit a given pair of input/output examples to mimic program execution, in which the execution correctness is more important than the readability of source code."
 * Test data/case generation
+
 # Taxonomies of task
 
 There are multiple methods to category the tasks. 
 
-Taxonomy based on the goals
+Taxonomy based on the actions
 * Analysis: the category of tasks to understand source code, without changing them. Typical examples include these related to compiler Analysis
 * Transformation: source-to-source translation or language-to-language translation for modernization, code refactoring, porting to new platforms, and so on
   * Optimization: a special transformation aimed to improve performance, efficiency and so on. 
 * Code Generation: generating code from higher level specification
- 
+
+Program Comprehension
+* Change Analysis
+* Code summarization
+* entity identification
+* program classification 
 
 Taxonomy based on input and output
 * Code to Analysis
