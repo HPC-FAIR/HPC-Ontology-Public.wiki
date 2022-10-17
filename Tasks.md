@@ -15,7 +15,7 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
 * Code Repair: or Program Repair, fixing issues in source code. reproducing a code without an existing defect. The defects are found by mining git repositories for very simple commits with descriptive message of the the issue being fixed.
 * Code Translation: transforming code into another form
 * Code Summarization: or Code Documentation Generation. generating natual language summary/documentation/comments for a given code snippet   
-* Code Generation: 
+* Code Generation: generating a snippet of code given a natural language description.  data visualization, bash commands, solve interview-level programming questions.
 * Program synthesis: constructing full or partial programs that complete a specified task. Generating source code from logic statements, input/output pairs, or natural language description. 
   * Semantic Parsing: the program specification is in natural language only. generating executable meaning representations,
 such as lambda calculus or database queries. an unambiguous meaning representation (also referred to as logical forms or semantic representations).  Compared to "Code Generation from Natural Language", Semantic parsing also includes other executable representations such as first order logic and graphs.
