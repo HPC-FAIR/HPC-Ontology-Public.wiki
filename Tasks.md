@@ -14,7 +14,7 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
 * Code Summarization: generating natual language summary/documentation/comments from source code
   * Code Documentation Generation
 * Code Generation: 
-  * Program synthesis: Generating source code form natural language description
+* Program synthesis: constructing full or partial programs that complete a specified task. Generating source code from logic statements, input/output pairs, or natural language description. 
 * Defect Detection: use commits with information about resolved vulnerabilities to predict detects in new code. detecting errors, bugs in source code??
 * Documentation Translation: translating document from one natual language to another. This is a natural language processing task.
 * Performance Modeling: modeling the performance of a program, predicting its execution time 
