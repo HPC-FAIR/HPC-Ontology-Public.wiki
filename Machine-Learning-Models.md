@@ -4,3 +4,4 @@ Notable AI/ML models in this domain of applying ML to source code
 * CodeBERT:  code clone, etc.
 * word2vec: AST-based RNNs with pretrained word embeddings
 * MulCode: a pretrained transformer model BERT combined with an ASTbased LSTM to encode a code sequence and structure. Evaluated on three classification tasks including clone detection.
+* code2vec: a code embedding of abstract syntax tree paths for semantic code search
