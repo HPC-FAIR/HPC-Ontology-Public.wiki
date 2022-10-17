@@ -9,9 +9,9 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
   * Source code classification and tagging  
 * Cloze Testing: occlusion test or “filling the blank”, predicting the correct token in a code function given a natural language description and a code function with a masked token.
 * Clone Detection: find similar pair of code. estimating semantic similarity between two codes. detecting portions of code that mean or do the same thing. Can be considered a sub-field of program analysis.
-* Code Completion: completing code based existing code or comments. predict the next code token or the next section of code.
+* Code Completion: completing code based existing code or comments. predict the next code token or the next section of code. Generating a code snippet that best completes a given program.
 * Code Search: find matching code for a given natual language query
-* Code Refinement
+* Code Refinement: automatically rewriting a codebase which is either buggy or convoluted.
 * Code Repair: repair codebases given a compiler error message and a corresponding codebase. or Program Repair, fixing issues in source code. reproducing a code without an existing defect. The defects are found by mining git repositories for very simple commits with descriptive message of the the issue being fixed.
 * Code Translation: transforming code into another form. translate source code from a particular language (e.g. Python) to another
 language (e.g. JavaScript). Also known as Code Transpiling.
