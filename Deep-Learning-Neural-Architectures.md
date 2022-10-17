@@ -7,6 +7,6 @@ Neural architectures describe the general structure of the neural network(s), in
 
 
 
-References
+# References
 
 Dipanjan Sarkar, Raghav Bali, and Tamoghna Ghosh. 2019. Hands-on transfer learning with Python: implement advanced deep learning and neural network models using TensorFlow and Keras. OCLC: 1148204369.
