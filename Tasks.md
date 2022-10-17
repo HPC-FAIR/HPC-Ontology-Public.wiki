@@ -1,9 +1,11 @@
 Focusing on the domain of analyzing, transforming, and optimizing source code, we identify the folloing typical tasks (sorted alphabetically): 
 * Algorithm Classification: 
+* Cloze Testing
+* Clone Detection
 * Code Completion: completing code based existing code or comments
+* Code Search
 * Code Repair: fixing issues in source code
 * Code Translation: transforming code into another form
-* Cloze Testing
 * Code Summarization: generating natual language summary/documentation/comments from source code
 * Code Synthesis: Generating source code form natural language description
 * Defect Detection: detecting errors, bugs in source code
