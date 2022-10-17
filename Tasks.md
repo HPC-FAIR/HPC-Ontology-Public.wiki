@@ -4,6 +4,9 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
   * Reachability
   * Dominator trees
   * Liveness analysis
+  * Predicting variable names and types in JavaScript: JSNice
+  * Mapping comments onto code tokens
+  * Source code classification and tagging
 * Cloze Testing: occlusion test or “filling the blank”
 * Clone Detection: find similar pair of code
 * Code Completion: completing code based existing code or comments. predict the next code token or the next section of code.
