@@ -14,14 +14,14 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
 * Code Refinement
 * Code Repair: or Program Repair, fixing issues in source code. reproducing a code without an existing defect. The defects are found by mining git repositories for very simple commits with descriptive message of the the issue being fixed.
 * Code Translation: transforming code into another form
-* Code Summarization: generating natual language summary/documentation/comments from source code
-  * Code Documentation Generation
+* Code Summarization: or Code Documentation Generation. generating natual language summary/documentation/comments for a given code snippet   
 * Code Generation: 
 * Program synthesis: constructing full or partial programs that complete a specified task. Generating source code from logic statements, input/output pairs, or natural language description. 
-  * Semantic Parsing: the program specification is in natural language only. 
+  * Semantic Parsing: the program specification is in natural language only. generating executable meaning representations,
+such as lambda calculus or database queries. an unambiguous meaning representation (also referred to as logical forms or semantic representations).  Compared to "Code Generation from Natural Language", Semantic parsing also includes other executable representations such as first order logic and graphs.
   * Fuzzing: generate random but functioning programs for benchmarks and compiler fuzzing.
 * Defect Detection: use commits with information about resolved vulnerabilities to predict detects in new code. detecting errors, bugs in source code??
-* Documentation Translation: translating document from one natual language to another. This is a natural language processing task.
+* Documentation Translation: translating document from one natual language to another. This is also a natural language processing task.
 * Performance Modeling: modeling the performance of a program, predicting its execution time 
 
 # Taxonomies of task
