@@ -16,6 +16,9 @@ Code Search
 and integrates the retrieved code into a Java codebase."
 
 
+Code Summarization/Documentation Generation
+* Two datasets of Python and natural language comments called the Django and Euler datasets.
+
 # references
 
 * A Survey on Artificial Intelligence for Source Code: A Dialogue Systems Perspective, 2022
