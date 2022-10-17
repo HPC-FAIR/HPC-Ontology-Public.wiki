@@ -15,10 +15,12 @@ Code Search
 * NLP2TestableCode: "an Eclipse IDE plugin that retrieves code snippets from the StackOverflow database using natural language queries
 and integrates the retrieved code into a Java codebase."
 
-
 Code Summarization/Documentation Generation
 * Two datasets of Python and natural language comments called the Django and Euler datasets.
 
+Datasets with natural langauge to programmming language pairs (NL-PL)
+* close to 100 listed in [1] Table 3
+
 # references
 
-* A Survey on Artificial Intelligence for Source Code: A Dialogue Systems Perspective, 2022
+* [1] A Survey on Artificial Intelligence for Source Code: A Dialogue Systems Perspective, 2022
