@@ -1,19 +1,23 @@
 Focusing on the domain of analyzing, transforming, and optimizing source code, we identify the folloing typical tasks (sorted alphabetically): 
-* Algorithm Classification: 
-* Cloze Testing
-* Clone Detection
-* Code Completion: completing code based existing code or comments
-* Code Search
-* Code Repair: fixing issues in source code
+* Algorithm Classification: detecting the use of a finite set of algorithms in a code.
+* Compiler analysis: 
+  * Reachability
+  * Dominator trees
+  * Liveness analysis
+* Cloze Testing: occlusion test or “filling the blank”
+* Clone Detection: find similar pair of code
+* Code Completion: completing code based existing code or comments. predict the next code token or the next section of code.
+* Code Search: find matching code for a given natual language query
+* Code Repair: fixing issues in source code. reproducing a code without an existing defect. The defects are found by mining git repositories for very simple commits with descriptive message of the the issue being fixed.
 * Code Translation: transforming code into another form
 * Code Summarization: generating natual language summary/documentation/comments from source code
-* Code Synthesis: Generating source code form natural language description
-* Defect Detection: detecting errors, bugs in source code
+* Code Generation/Synthesis: Generating source code form natural language description
+* Defect Detection: use commits with information about resolved vulnerabilities to predict detects in new code. detecting errors, bugs in source code??
 * Performance Modeling: modeling the performance of a program, predicting its execution time 
 
 Excluded
 * Documentation Translation: translating document from one natual language to another. This is a natural language processing task.
-* Compiler analysis: too broad, need fine-grain task.
+
 
 # Taxonomies of task
 
