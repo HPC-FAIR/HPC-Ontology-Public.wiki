@@ -1,15 +1,17 @@
-Focusing on the domain of analyzing, transforming, and optimizing source code, we identify the folloing typical tasks: 
+Focusing on the domain of analyzing, transforming, and optimizing source code, we identify the folloing typical tasks (sorted alphabetically): 
+* Algorithm Classification: 
+* Code Completion: completing code based existing code or comments
+* Code Repair: fixing issues in source code
+* Code Translation: transforming code into another form
+* Cloze Testing
+* Code Summarization: generating natual language summary/documentation/comments from source code
+* Code Synthesis: Generating source code form natural language description
+* Defect Detection: detecting errors, bugs in source code
+* Performance Modeling: modeling the performance of a program, predicting its execution time 
 
-* Performance Modeling 
-* Algorithm Classification
-* Defect detection
-* Performance Modeling
-
-* Algorithm Classification
-* Defect Detection
-* Code Completion
-
-
+Excluded
+* Documentation Translation: translating document from one natual language to another. This is a natural language processing task.
+* Compiler analysis: too broad, need fine-grain task.
 
 # Taxonomies of task
 
