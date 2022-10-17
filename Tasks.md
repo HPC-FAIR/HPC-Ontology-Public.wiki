@@ -6,9 +6,9 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
   * Liveness analysis
   * Predicting variable names and types in JavaScript: JSNice
   * Mapping comments onto code tokens
-  * Source code classification and tagging
+  * Source code classification and tagging  
 * Cloze Testing: occlusion test or “filling the blank”
-* Clone Detection: find similar pair of code
+* Clone Detection: find similar pair of code. estimating semantic similarity between two codes. detecting portions of code that mean or do the same thing. Can be considered a sub-field of program analysis.
 * Code Completion: completing code based existing code or comments. predict the next code token or the next section of code.
 * Code Search: find matching code for a given natual language query
 * Code Refinement
