@@ -12,6 +12,7 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
 * Code Translation: transforming code into another form
 * Code Summarization: generating natual language summary/documentation/comments from source code
 * Code Generation/Synthesis: Generating source code form natural language description
+  * Program synthesis
 * Defect Detection: use commits with information about resolved vulnerabilities to predict detects in new code. detecting errors, bugs in source code??
 * Performance Modeling: modeling the performance of a program, predicting its execution time 
 
