@@ -12,6 +12,7 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
   * Idiom mining: pattern mining?
   * Program verification
   * Quality assessment
+    * Code smell detection: classify smelly snippets from non-smelly code. Code smells impair the code quality and make the software difficult to extend and maintain
 * Cloze Testing: occlusion test or “filling the blank”, predicting the correct token in a code function given a natural language description and a code function with a masked token.
 * Clone Detection: find similar pair of code. estimating semantic similarity between two codes. detecting portions of code that mean or do the same thing. Can be considered a sub-field of program analysis.
 * Code Completion: completing code based existing code or comments. predict the next code token or the next section of code. Generating a code snippet that best completes a given program.
