@@ -10,6 +10,7 @@ For the definition of tasks, please refer to [Tasks](Tasks).
 | Devign ||x|||
 | BigCloneBench |x||||
 | POJ-104 |x||||
+| Python8000 |x||||
 | CodeXGLUE |||x|x|
 | Github Java Corpus |||x||
 | CONCODE |||x||
