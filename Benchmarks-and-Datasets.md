@@ -12,6 +12,9 @@ For the definition of tasks, please refer to [Tasks](Tasks).
 | CodeXGLUE |||x|x|
 | Github Java Corpus |||x||
 | CONCODE |||x||
+| AdvTest |||x||
+| CosQA   |||x||
+| CoNaLa  |||x||
 | CodeTrans ||||x|
 | DeepCom |||x||
 | DeepTyper ||||x|
