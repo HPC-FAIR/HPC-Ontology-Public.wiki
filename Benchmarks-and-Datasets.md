@@ -7,6 +7,7 @@ For the definition of tasks, please refer to [Tasks](Tasks).
 | GLUECode |||||
 | Wang (2020) ||x|||
 | Defects4J ||x|||
+| Devign ||x|||
 | BigCloneBench |x||||
 | POJ-104 |x||||
 | CodeXGLUE |||x|x|
