@@ -11,6 +11,7 @@ Focusing on the domain of analyzing, transforming, and optimizing source code, w
   * API mining
   * Idiom mining: pattern mining?
   * Program verification
+  * Inferring Coding Conventions
   * Quality assessment: assess or predict issues related to various quality attributes such as reliability, maintainability,
 and run-time performance.
     * Code smell detection: classify smelly snippets from non-smelly code. Code smells impair the code quality and make the software difficult to extend and maintain
