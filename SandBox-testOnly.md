@@ -21,7 +21,7 @@ graph TD;
     C-->D;
 ```
 
-[Link Text for a wiki page named Tasks](Tasks)
+[Link Text for a wiki page named Tasks](Tasks)  `[Link Text for a wiki page named Tasks](Tasks)`
 
 https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
 
