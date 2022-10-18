@@ -12,7 +12,6 @@ For the definition of tasks, please refer to [Tasks](Tasks).
 | Devign        ||x|||
 | Github Java Corpus |||x||
 | CONCODE |||x||
-| AdvTest |||x||
 | CosQA   |||x||
 | CoNaLa  |||x||
 | CodeTrans ||||x|
@@ -31,7 +30,7 @@ Code Search
 * CodeSearchNet : collected from GitHub
 * NLP2TestableCode: "an Eclipse IDE plugin that retrieves code snippets from the StackOverflow database using natural language queries
 and integrates the retrieved code into a Java codebase."
-
+* AdvTest: 
 Code Summarization/Documentation Generation
 * Two datasets of Python and natural language comments called the Django and Euler datasets.
 
