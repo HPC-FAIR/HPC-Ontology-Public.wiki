@@ -1,7 +1,7 @@
 Focusing on the domain of analyzing, transforming, and optimizing source code, we identify the folloing typical tasks (sorted alphabetically): 
-* Algorithm Classification: detecting the use of a finite set of algorithms in a code.
 * Program analysis:  or compiler analysis
-  * Code Representation
+  * Algorithm Classification: detecting the use of a finite set of algorithms in a code.
+  * Code Representation: study effective representation
   * Reachability
   * Dominator trees
   * Liveness analysis
