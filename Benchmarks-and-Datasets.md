@@ -41,3 +41,4 @@ Many more Datasets with natural langauge to programmming language pairs (NL-PL)
 # references
 
 * [1] A Survey on Artificial Intelligence for Source Code: A Dialogue Systems Perspective, 2022
+* [Wang 2000] W. Wang, G. Li, B. Ma, X. Xia and Z. Jin, "Detecting Code Clones with Graph Neural Network and Flow-Augmented Abstract Syntax Tree," 2020 IEEE 27th International Conference on Software Analysis, Evolution and Reengineering (SANER), 2020, pp. 261-271, doi: 10.1109/SANER48275.2020.9054857.
