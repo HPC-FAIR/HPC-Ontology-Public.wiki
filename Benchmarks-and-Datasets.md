@@ -1,3 +1,12 @@
+There are so many tasks within the domain of source code analysis and optimizations. We focus on a few representative tasks only and collect the relevant datasets in the following table. 
+
+ 
+| Dataset/Benchmark | Clone Detection | Defect Detection | Code Translation |  Code Generation |
+| --- | --- | --- | --- | --- |
+| CodeXGLUE | ||||
+| GLUECode | ||||
+
+
 List
 * CodeXGLUE
 * GLUECode: evaluates machine learning models on local and global understanding evaluation of source code. Local reasoning is to predict a masked operator. The global understanding task is NPath prediction
