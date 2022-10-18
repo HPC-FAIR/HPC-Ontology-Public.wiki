@@ -12,8 +12,6 @@ For the definition of tasks, please refer to [Tasks](Tasks).
 | Devign        ||x|||
 | Github Java Corpus |||x||
 | CONCODE |||x||
-| CosQA   |||x||
-| CoNaLa  |||x||
 | CodeTrans ||||x|
 | DeepTyper ||||x|
 | CodeXGLUE     |||x|x|
@@ -33,8 +31,10 @@ and integrates the retrieved code into a Java codebase."
 * AdvTest: 
 Code Summarization/Documentation Generation
 * Two datasets of Python and natural language comments called the Django and Euler datasets.
+* CosQA: 20,000+ web queries for code search and question answering (2021)
+* CoNaLa: Learning to mine aligned code and natural language pairs from stack overflow
 
-Many more Datasets with natural langauge to programmming language pairs (NL-PL)
+Code Generation(text2code): Many more Datasets with natural langauge to programmming language pairs (NL-PL)
 * close to 100 listed in [1] Table 3
 
 # references
