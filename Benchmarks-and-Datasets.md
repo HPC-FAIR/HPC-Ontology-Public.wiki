@@ -4,24 +4,20 @@ For the definition of tasks, please refer to [Tasks](Tasks).
  
 | Dataset/Benchmark | Clone Detection | Defect Detection | Code Generation (text2code) |  Code Translation (code2code) |
 | --- | --- | --- | --- | --- |
-| GLUECode |||||
-| Wang (2020) ||x|||
-| Defects4J ||x|||
-| Devign ||x|||
 | BigCloneBench |x||||
-| POJ-104 |x||||
-| Python8000 |x||||
-| CodeXGLUE |||x|x|
+| POJ-104       |x||||
+| Python8000    |x||||
+| Wang (2020)   ||x|||
+| Defects4J     ||x|||
+| Devign        ||x|||
 | Github Java Corpus |||x||
 | CONCODE |||x||
 | AdvTest |||x||
 | CosQA   |||x||
 | CoNaLa  |||x||
 | CodeTrans ||||x|
-| DeepCom |||x||
 | DeepTyper ||||x|
-
-
+| CodeXGLUE     |||x|x|
 
 Other datasets
 
