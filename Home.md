@@ -6,5 +6,5 @@ The target audience is the developers and researchers in High-performance comput
 
 Users used under stand the following concepts first
 * [Tasks](Tasks) : code analysis, generation tasks
-* [Benchmarks and Datasets](Benchmarks and Datasets) : the benchmarks and datasets to train, evaluate, and test ML models
-* [Machine Learning Models](Machine Learning Models) : the available ML models to solve various tasks.
+* [Benchmarks and Datasets](Benchmarks-and-Datasets) : the benchmarks and datasets to train, evaluate, and test ML models
+* [Machine Learning Models](Machine-Learning-Models) : the available ML models to solve various tasks.
