@@ -9,3 +9,11 @@ $$
 $$
 
 $$\gamma_n=\frac{\left|\left(\mathbf{x}_n-\mathbf{x}_{n-1}\right)^T\left[\nabla F\left(\mathbf{x}_n\right)-\nabla F\left(\mathbf{x}_{n-1}\right)\right]\right|}{\left\|\nabla F\left(\mathbf{x}_n\right)-\nabla F\left(\mathbf{x}_{n-1}\right)\right\|^2}$$
+
+
+https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
