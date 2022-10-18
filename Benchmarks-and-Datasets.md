@@ -1,10 +1,21 @@
 There are so many tasks within the domain of source code analysis and optimizations. We focus on a few representative tasks only and collect the relevant datasets in the following table. 
 
+For the definition of tasks, please refer to [Tasks](Tasks). 
  
-| Dataset/Benchmark | Clone Detection | Defect Detection | Code Translation |  Code Generation |
+| Dataset/Benchmark | Clone Detection | Defect Detection | Code Generation (text2code) |  Code Translation (code2code) |
 | --- | --- | --- | --- | --- |
-| CodeXGLUE | ||||
-| GLUECode | ||||
+| GLUECode |||||
+| Wang (2020) ||x|||
+| Defects4J ||x|||
+| BigCloneBench |x||||
+| POJ-104 |x||||
+| CodeXGLUE |||x|x|
+| Github Java Corpus |||x||
+| CONCODE |||x||
+| CodeTrans ||||x|
+| DeepCom |||x||
+| DeepTyper ||||x|
+
 
 
 List
