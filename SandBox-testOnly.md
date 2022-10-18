@@ -1,3 +1,5 @@
+https://github.blog/2022-05-19-math-support-in-markdown/
+
 test inlined math $y=x^3$. 
 
 Block of math
