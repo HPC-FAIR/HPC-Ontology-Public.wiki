@@ -27,6 +27,7 @@ language (e.g. JavaScript). Also known as Code Transpiling.
   * Code migration: another name?
   * Code Obfuscation
   * Code deobfuscation
+  * Decompilation: Generating source code from binary code
 * Code Summarization: or Code Documentation Generation. generating natual language summary/documentation/comments for a given code snippet
 * Code Generation: generating a snippet of code given a natural language description.  data visualization, bash commands, solve interview-level programming questions.
   * Program synthesis: constructing full or partial programs that complete a specified task. Generating source code from logic statements, input/output pairs, or natural language description. 
