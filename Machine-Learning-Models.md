@@ -12,6 +12,13 @@ Code Documentation Generation
 * PLBART (Ahmad et al., 2021), 
 * ProphetNET-X (Qi et al., 2021)
 
+# Pain points for users to find a suitable model
+
+many features need to match user requirements
+* model architectures: decoder, encoder, encoder-decoder
+* pretraining datasets:  the programming languages users want to use may not be in the datasets
+* size limit: too large to fit into users' environment: APIs may be a workaround
+
 # Code Generation/Program Synthesis
 * CodeT5: https://github.com/salesforce/CodeT5, CodeT5 is a new pre-trained encoder-decoder model for programming languages, which is pre-trained on 8.35M functions in 8 programming languages (Python, Java, JavaScript, PHP, Ruby, Go, C, and C#). In total, it achieves state-of-the-art results on 14 sub-tasks in a code intelligence benchmark - [CodeXGLUE](https://github.com/microsoft/CodeXGLUE).
   * Y. Wang, W. Wang, S. R. Joty, and S. C. H. Hoi. CodeT5: Identifier-aware unified pre-trained encoder-decoder models for code understanding and generation. In EMNLP (1), pages 8696–8708. Association for Computational Linguistics, 2021.
