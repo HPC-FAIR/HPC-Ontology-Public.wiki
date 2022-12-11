@@ -66,6 +66,17 @@ Taxonomy based on input and output
 * Text to Text
 * semantic matching  
 
+# Code Generation/Program Synthesis
+
+Code Generation: generating a snippet of code given a natural language description.  data visualization, bash commands, solve interview-level programming questions.
+  * Program synthesis: constructing full or partial programs that complete a specified task. Generating source code from logic statements, input/output pairs, or natural language description. 
+  * Semantic Parsing: the program specification is in natural language only. generating executable meaning representations,
+such as lambda calculus or database queries. an unambiguous meaning representation (also referred to as logical forms or semantic representations).  Compared to "Code Generation from Natural Language", Semantic parsing also includes other executable representations such as first order logic and graphs.
+  * Fuzzing: generate random but functioning programs for benchmarks and compiler fuzzing.
+
+SOTA
+* https://paperswithcode.com/sota/text-to-code-generation-on-codexglue-concode
+
 # References
 
 * Triet H. M. Le, Hao Chen, and Muhammad Ali Babar. 2020. Deep Learning for Source Code Modeling and Generation: Models, Applications, and Challenges. ACM Comput. Surv. 53, 3, Article 62 (May 2021), 38 pages. https://doi.org/10.1145/3383458
