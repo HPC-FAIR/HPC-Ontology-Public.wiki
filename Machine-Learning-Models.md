@@ -11,3 +11,7 @@ Code Documentation Generation
 * CodeBERT (Feng et al., 2020), 
 * PLBART (Ahmad et al., 2021), 
 * ProphetNET-X (Qi et al., 2021)
+
+# Code Generation/Program Synthesis
+* CodeT5: Y. Wang, W. Wang, S. R. Joty, and S. C. H. Hoi. CodeT5: Identifier-aware unified pre-trained encoder-decoder models for code understanding and generation. In EMNLP (1), pages 8696–8708. Association for Computational Linguistics, 2021.
+** "CodeT5 [Wang et al., 2021] is a multi-lingual code-aware language model pretrained on large-scale source code corpora curated from Github. With a unified encoder-decoder architecture, CodeT5 achieves state-of-the-art performance in a wide range of code intelligence tasks in the CodeXGLUE benchmark [Lu et al., 2021] including both code understanding and generation tasks. " from CodeRL'2022
