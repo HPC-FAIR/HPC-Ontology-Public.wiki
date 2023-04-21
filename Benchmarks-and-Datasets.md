@@ -72,6 +72,20 @@ The FLAN collection (Longpre et al., 2023) contains 15M examples covering 1836 t
 | Self-Instruct (Wang et al., 2022a) | 175 | 52,445 | English | Model Generated Instruct. | Tuning | Open | No |
 | Unnatural Instructions (Honovich et al., 2022) | - | 240,000 | English | Model Generated Instruct. | Tuning | Open | No |
 | Alpaca (Taori et al., 2023) | 175 | 51,942 | English | Model Generated Instruct. | Tuning | Open | No |
+| OIG (AI, 2021) | 30 | 43M | English | Mixed | Instruct. Tuning | Open | No |
+| Baize (Xu et al., 2023) | 3 | 100K+ | English | Model Generated Chat | Open | No |
+| Camel (Guohao et al., 2023) | - | 115K | English | Model Generated Instruct. Tuning, Chat | Open | No |
+| UltraChat (Ding et al., 2023) | - | 675K | English | Model Generated Chat | Open | No |
+| Dolly (Databricks, 2022) | 7 | 15,000 | English | Human Annotated Instruct. Tuning | Open | Yes |
+| Guanaco-Dataset (JosephusCheung, 2021) | 175 | 534,530 | Multilingual | Mixed | Instruct. Tuning | Open | No |
+| ChatLLaMA Chinese-ChatLLaMA (YDli-ai, 2021) | - | - | Multilingual | Mixed | Instruct. Tuning | Open | No |
+| GPT-4-LLM (Peng et al., 2023) | 175 | 165K | Multilingual | Model Generated RLHF, Instruct. Tuning | Open | No |
+| ShareGPT (ShareGPT, 2021) | - | - | Multilingual | Model Generated Instruct. Tuning, Chat | Closed | Yes |
+| SHP (Ethayarajh et al., 2023) | 18 | 385K | English | Existing, Human Annotated RLHF, Instruct. Tuning | Open | Yes |
+| HH-RLHF (Bai et al., 2022; Anthropic, 2022; Ganguli et al., 2022) | - | 169,550 | English | Mixed RLHF, Instruct. Tuning | Open | Yes |
+| HC3 (Guo et al., 2023) | 12 | 37,175 | Multilingual | Mixed | Instruct. Tuning | Open | Yes |
+| Stack-Exchange-Preferences (Lambert et al., 2023) | - | 10M | English | Existing RLHF, Instruct. Tuning | Open | Yes |
+| InstructWild (Xue et al., 2023) | 429 | 104K | Multilingual | Model Generated Instruct. Tuning | Open | No |
 
 Source: Chinese Open Instruction Generalist: A Preliminary Release, 2023, https://arxiv.org/abs/2304.07987
 
