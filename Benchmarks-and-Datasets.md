@@ -84,8 +84,8 @@ The FLAN collection (Longpre et al., 2023) contains 15M examples covering 1836 t
 | SHP (Ethayarajh et al., 2023) | 18 | 385K | English | Existing, Human Annotated |  RLHF, Instruct. Tuning | Open | Yes |
 | HH-RLHF (Bai et al., 2022; Anthropic, 2022; Ganguli et al., 2022) | - | 169,550 | English | Mixed | RLHF, Instruct. Tuning | Open | Yes |
 | HC3 (Guo et al., 2023) | 12 | 37,175 | Multilingual | Mixed | Instruct. Tuning | Open | Yes |
-| Stack-Exchange-Preferences (Lambert et al., 2023) | - | 10M | English | Existing RLHF, Instruct. Tuning | Open | Yes |
-| InstructWild (Xue et al., 2023) | 429 | 104K | Multilingual | Model Generated Instruct. Tuning | Open | No |
+| Stack-Exchange-Preferences (Lambert et al., 2023) | - | 10M | English | Existing | RLHF, Instruct. Tuning | Open | Yes |
+| InstructWild (Xue et al., 2023) | 429 | 104K | Multilingual | Model Generated | Instruct. Tuning | Open | No |
 
 Source: Chinese Open Instruction Generalist: A Preliminary Release, 2023, https://arxiv.org/abs/2304.07987
 
