@@ -44,6 +44,15 @@ https://paperswithcode.com/task/code-generation
 * CodeContests
 * HumanEval problem solving dataset described in the paper "Evaluating Large Language Models Trained on Code". It used to measure functional correctness for synthesizing programs from docstrings. It consists of 164 original programming problems, assessing language comprehension, algorithms, and simple mathematics, with some comparable to simple software interview questions. https://github.com/openai/human-eval , Python only
 
+# Instruction Tuning Datasets
+
+The FLAN collection (Longpre et al., 2023) contains 15M examples covering 1836 tasks
+* Longpre, S., Hou, L., Vu, T., Webson, A., Chung, H. W., Tay, Y., Zhou, D., Le, Q. V., Zoph, B., Wei, J., and Roberts, A.
+(2023). The flan collection: Designing data and methods for effective instruction tuning. ARXIV.ORG.
+
+
+100k real conversations between patients and doctors from HealthCareMagic.com [HealthCareMagic-100k](https://drive.google.com/file/d/1lyfqIwlLSClhgrCutWuEe_IACNq6XNUt/view?usp=sharing), used to train ChatDoctor: https://github.com/Kent0n-Li/ChatDoctor
+
 # References
 
 * [1] A Survey on Artificial Intelligence for Source Code: A Dialogue Systems Perspective, 2022
