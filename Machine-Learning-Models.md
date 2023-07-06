@@ -30,6 +30,9 @@ Code Documentation Generation
 | StarCoder | 2023/05/4 | 15B | Code | 1T tokens | 8192 | Weights |
 | StarChat-Alpha | 2023/05/4 | 16B | Code | 31k instr./resp. | 8192 | Weights |
 
+MPT-30B: context length of 8192.
+
+StableLM-Alpha: context length of 4096
 
 # Pain points for users to find a suitable model
 
