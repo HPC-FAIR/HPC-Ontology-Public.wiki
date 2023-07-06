@@ -15,7 +15,7 @@ Code Documentation Generation
 # Representative Models as of June, 2023
 
 | Model Name | Released | Size | Training data Type | Size | Token Limit | Avail. |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+|-------|-------|-------|-------|-------|-------|-------|
 | BERT | 2018/10 | 340M | Text | 3.5B words | 512 | Weights |
 | CodeBERT | 2020/11 | 125M | Mixed | 2.1M(bimodal)<br>6.4M (unimodal) | 512 | Weights |
 | Megatron | 2021/04 | 1T | Text | 174 GB | 512 | Weights |
