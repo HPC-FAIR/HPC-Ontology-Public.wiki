@@ -34,6 +34,8 @@ MPT-30B: context length of 8192.
 
 StableLM-Alpha: context length of 4096
 
+XGen-7B : 2023/06, [Long Sequence Modeling with XGen: A 7B LLM Trained on 8K Input Sequence Length](https://blog.salesforceairesearch.com/xgen/)
+
 # Pain points for users to find a suitable model
 
 many features need to match user requirements
