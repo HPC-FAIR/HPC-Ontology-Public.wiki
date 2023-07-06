@@ -12,6 +12,25 @@ Code Documentation Generation
 * PLBART (Ahmad et al., 2021), 
 * ProphetNET-X (Qi et al., 2021)
 
+# Representative Models as of June, 2023
+
+| Model | Name | Released | Size | Training data | Type | Size | Token Limit | Avail. |
+|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+| BERT | 2018/10 | 340M | Text | 3.5B words | 512 | Weights |
+| CodeBERT | 2020/11 | 125M | Mixed | 2.1M(bimodal)<br>6.4M (unimodal) | 512 | Weights |
+| Megatron | 2021/04 | 1T | Text | 174 GB | 512 | Weights |
+| GraphCodeBERT | 2021/05 | 110M | Code | 2.3M functions | 512 | Weights |
+| CodeT5 | 2021/11 | 770M | Code | 8.35M instances | 512 | Weights |
+| GPT-3 | 2022/03/15 | 175B | Mixed | 500B tokens | 4096 | Weights |
+| LLaMA | 2023/02/24 | 7~65B | Mixed | 1.4T tokens | 4096 | Weights* |
+| GPT-4 | 2023/03/14 | 1T | Mixed | undisclosed | 8k/32k | API* |
+| BARD | 2023/03/21 | 1.6B | Mixed | 1.56T words | 1000 | API |
+| Cerebras-GPT | 2023/03/28 | 0.11~13B | Text | 800 GB | 2048 | Weights |
+| Dolly 2.0 | 2023/04/12 | 3~12B | Text | 15k instr./resp. | 2048 | Weights |
+| StarCoder | 2023/05/4 | 15B | Code | 1T tokens | 8192 | Weights |
+| StarChat-Alpha | 2023/05/4 | 16B | Code | 31k instr./resp. | 8192 | Weights |
+
+
 # Pain points for users to find a suitable model
 
 many features need to match user requirements
