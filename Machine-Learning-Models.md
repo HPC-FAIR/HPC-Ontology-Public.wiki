@@ -48,3 +48,7 @@ many features need to match user requirements
 * CodeRL: based on CodeT5, with added reinforcement learning, https://arxiv.org/abs/2207.01780 
 * PanGu-Coder: Program Synthesis with Function-Level Language Modeling, https://arxiv.org/abs/2207.11280 
 * AlphaCode: Deepmind’s encoder-decoder model to generate source code from natural language code competition problems https://www.science.org/doi/10.1126/science.abq1158  
+
+# References
+
+https://github.com/eugeneyan/open-llms
